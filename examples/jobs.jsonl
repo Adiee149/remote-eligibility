@@ -1,0 +1,4 @@
+{"id":"worldwide-remote","work_mode":"remote","worldwide":true}
+{"id":"us-only-remote","work_mode":"remote","allowed_countries":["US"]}
+{"id":"remote-no-country-info","work_mode":"remote"}
+{"id":"india-hybrid","work_mode":"hybrid","allowed_countries":["IN"]}
